@@ -1,0 +1,30 @@
+/* 原版 CSS 在构建时原样引入，以下仅处理宿主隔离、对话框和窄屏。 */
+:host { display:block; width:100%; min-width:0; }
+.photo-app {
+  font-size:16px; line-height:normal; text-align:left; font-weight:400;
+  letter-spacing:normal; text-shadow:none; font-style:normal; white-space:normal;
+  color-scheme:normal; direction:ltr; overflow-wrap:anywhere; container-type:inline-size;
+}
+.tb-item, .kv-v, .role-tag { min-width:0; }
+.npc-card.expanded .npc-body { display:block; }
+.photo-dialog {
+  position:fixed; inset:0; width:100%; height:100%; max-width:none; max-height:none;
+  background:transparent; border:0; color:inherit; overflow:hidden; margin:0; padding:0;
+}
+.photo-dialog::backdrop { background:transparent; }
+.photo-dialog .global-overlay { width:100%; height:100%; }
+.modal { max-height:min(85vh,85dvh); }
+.notice { display:flex; align-items:center; justify-content:space-between; gap:10px; padding:8px 5px 2px; font-size:13px; line-height:1.5; color:var(--text-main); }
+.notice .m-btn { flex:0 0 auto; width:auto; padding:6px 12px; }
+.notice span { background:var(--bg-card); padding:3px 7px; border-radius:4px; }
+[role=button]:focus-visible,button:focus-visible { outline:2px solid var(--primary);outline-offset:-2px; }
+@container (max-width: 430px) {
+  .top-bar { padding:10px; gap:8px; }
+  .tb-item + .tb-item { padding-left:8px; }
+  .tb-label { letter-spacing:0; }
+  .npc-info { padding:10px 8px; }
+  .npc-info-head { gap:2px; }
+  .npc-info .kv-row { flex-wrap:wrap; row-gap:3px; }
+  .npc-info .npc-divider ~ .kv-row .kv-v { flex-basis:100%; text-align:left; }
+}
+@media (prefers-reduced-motion:reduce){ * {animation:none !important; transition:none !important;} }

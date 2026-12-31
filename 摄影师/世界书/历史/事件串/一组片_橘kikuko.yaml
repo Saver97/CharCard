@@ -1,0 +1,12 @@
+概述: 橘kikuko的「指路牌上方」从这次邀请开始，是否赴约、如何交片由当事人决定。
+事件:
+  - 开场_橘kikuko
+  - 约片_橘kikuko
+  - 交片_橘kikuko
+  - 重逢_橘kikuko
+结局:
+  - 事件ID: 约片_橘kikuko
+    分支ID: 暂缓
+  - 事件ID: 交片_橘kikuko
+  - 事件ID: 重逢_橘kikuko
+    分支ID: 停一停
